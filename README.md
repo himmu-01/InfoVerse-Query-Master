@@ -355,9 +355,9 @@ The project includes an experimental knowledge graph memory module intended for 
 Begin by cloning the project repository to your local machine.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/rag-chat-app.git
+git clone https://github.com/himmu-01/InfoVerse-Query-Master.git
 
-cd rag-chat-app
+cd InfoVerse-Query-Master
 ```
 
 
